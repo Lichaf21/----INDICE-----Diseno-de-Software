@@ -1,3 +1,3 @@
-# ----INDICE-----
+----INDICE-----
 Diseno-de-Software
-Lichaf21/Diseno-de-Software---INDICE--
+DS--[EJ-3.2.1](https://github.com/Lichaf21/Ejercicio-1-Generador-Basico-de-Perfiles-de-Usuario)
