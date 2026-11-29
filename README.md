@@ -2,6 +2,7 @@
 
 # Diseno-de-Software
 
+
 *Unidad 2*
 
 
@@ -26,6 +27,7 @@
 [.EJ9](https://github.com/Lichaf21/DS.2E1--Ejercicio-9-Sistema-de-Monitoreo-de-Metricas-de-Rendimiento)
 
 [.EJ10](https://github.com/Lichaf21/DS.2E1--Ejercicio-10-Contenedor-de-Estado-Global-y-Auditoria-de-Seguridad)
+
 
 
 °Ejercitacion 2:
@@ -80,15 +82,25 @@
 °Ejercitacion 2:
 
 [.EJ1](https://github.com/Lichaf21/DS.3E2--Ejercicio-1-Generador-Basico-de-Perfiles-de-Usuario)
+
 [.EJ2](https://github.com/Lichaf21/DS.3E2--Ejercicio-2-Creador-de-Conexiones-a-Repositorios-de-Archivos)
+
 [.EJ3](https://github.com/Lichaf21/DS.3E2--Ejercicio-3-Sistema-de-Alertas-por-Canal-de-Texto)
+
 [.EJ4](https://github.com/Lichaf21/DS.3E2--Ejercicio-4-Fabrica-de-Generadores-de-Facturas-Comerciales)
+
 [.EJ5](https://github.com/Lichaf21/DS.3E2--Ejercicio-5-Generador-de-Enemigos-para-Videojuego-de-Accion)
+
 [.EJ6](https://github.com/Lichaf21/DS.3E2--Ejercicio-6-Factoria-de-Metodos-de-Envio-Logistico)
+
 [.EJ7](https://github.com/Lichaf21/DS.3E2--Ejercicio-7-Generador-de-Componentes-de-Interfaz-Grafica-Minimalista)
+
 [.EJ8](https://github.com/Lichaf21/DS.3E2--Ejercicio-8-Refactorizacion-de-Codigo-Condicional-hacia-Factory-Method)
+
 [.EJ9](https://github.com/Lichaf21/DS.3E2--Ejercicio-9-Fabrica-Avanzada-de-Sensores-Ambientales-para-IoT)
+
 [.EJ10](https://github.com/Lichaf21/DS.3E2--Ejercicio-10-Sistema-Empresarial-de-Emision-de-Titulos-de-Propiedad)
+
 
 
 *Unidad 4*
