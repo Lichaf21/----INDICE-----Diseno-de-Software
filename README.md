@@ -3,3 +3,4 @@
 Diseno-de-Software
 
 DS--[EJ-3.2.1](https://github.com/Lichaf21/Ejercicio-1-Generador-Basico-de-Perfiles-de-Usuario)
+https://github.com/Lichaf21/DS.2E1--Ejercicio-1-Configuracion-Inicial-de-la-Aplicacion
