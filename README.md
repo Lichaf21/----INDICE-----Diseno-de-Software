@@ -5,7 +5,7 @@
 
 *Unidad 2*
 
-
+---------------------------
 °Ejercitacion 1:
 
 [.EJ1](https://github.com/Lichaf21/DS.2E1--Ejercicio-1-Configuracion-Inicial-de-la-Aplicacion)
@@ -52,31 +52,32 @@
 
 [EJ10](https://github.com/Lichaf21/DS.2E2--Ejercicio-10-Administrador-Concurrente-de-Turnos-de-Consultorio)
 
+---------------------------
 
 *Unidad 3*
 
-
+---------------------------
 °Ejercitacion 1:
 
-.EJ1
+[.EJ1](https://github.com/Lichaf21/DS.3E1--Ejercicio-1-Generador-Basico-de-Documentos-de-Texto)
 
-.EJ2
+[.EJ2](https://github.com/Lichaf21/DS.3E1--Ejercicio-2-Creador-de-Conexiones-a-Motores-de-Base-de-Datos)
 
-.EJ3
+[.EJ3](https://github.com/Lichaf21/DS.3E1--Ejercicio-3-Sistema-de-Notificaciones-Multiplataforma-Basico)
 
-.EJ4
+[.EJ4](https://github.com/Lichaf21/DS.3E1--Ejercicio-4-Fabrica-de-Exportadores-de-Reportes-Financieros)
 
-.EJ5
+[.EJ5](https://github.com/Lichaf21/DS.3E1--Ejercicio-5-Generador-de-Personajes-para-Videojuego-de-Rol)
 
-.EJ6
+[.EJ6](https://github.com/Lichaf21/DS.3E1--Ejercicio-6-Factoria-de-Metodos-de-Pago-para-Comercio-Electronico)
 
-.EJ7
+[.EJ7](https://github.com/Lichaf21/DS.3E1--Ejercicio-7-Generador-de-Elementos-de-Interfaz-Grafica-Adaptativa)
 
-.EJ8
+[.EJ8](https://github.com/Lichaf21/DS.3E1--Ejercicio-8-Refactorizacion-de-Codigo-Acoplado-hacia-Factory-Method)
 
-.EJ9
+[.EJ9](https://github.com/Lichaf21/DS.3E1--Ejercicio-9-Fabrica-Avanzada-de-Conectores-IoT-para-Telemetria)
 
-.EJ10
+[.EJ10](https://github.com/Lichaf21/DS.3E1--Ejercicio-10-Sistema-Empresarial-de-Emision-de-Comprobantes-Fiscales)
 
 
 °Ejercitacion 2:
@@ -101,11 +102,11 @@
 
 [.EJ10](https://github.com/Lichaf21/DS.3E2--Ejercicio-10-Sistema-Empresarial-de-Emision-de-Titulos-de-Propiedad)
 
-
+---------------------------
 
 *Unidad 4*
 
-
+---------------------------
 °Ejercitacion 1:
 
 [.EJ1](https://github.com/Lichaf21/DS.4E1--Ejercicio-1-Notificador-de-Cambio-de-Temperatura)
