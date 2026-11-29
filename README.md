@@ -1,4 +1,4 @@
-## |\----INDICE-----/|
+## |----INDICE-----|
 
 # Diseno-de-Software
 
